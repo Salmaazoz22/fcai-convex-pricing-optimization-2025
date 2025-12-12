@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+cvxpy
+jupyterlab
+notebook
+scikit-learn
